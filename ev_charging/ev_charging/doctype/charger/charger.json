@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-19 17:25:07.659095",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "charger_id",
+  "charging_station",
+  "charger_type",
+  "power",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "charger_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Charger Id",
+   "reqd": 1
+  },
+  {
+   "fieldname": "charging_station",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Charging Station",
+   "options": "Chargjng Station",
+   "reqd": 1
+  },
+  {
+   "fieldname": "charger_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Charger Type",
+   "options": "AC\nDC",
+   "reqd": 1
+  },
+  {
+   "fieldname": "power",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Power",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Available\nOccupied\nMaintenance",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-19 17:27:58.166571",
+ "modified_by": "Administrator",
+ "module": "Ev Charging",
+ "name": "Charger",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

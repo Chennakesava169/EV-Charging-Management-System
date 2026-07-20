@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-19 17:30:40.995002",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ev_user",
+  "charging_station",
+  "charger",
+  "booking_date",
+  "start_time",
+  "end_time",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "ev_user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ev User",
+   "options": "Ev User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "charging_station",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Charging Station",
+   "options": "Chargjng Station",
+   "reqd": 1
+  },
+  {
+   "fieldname": "charger",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Charger",
+   "options": "Charger",
+   "reqd": 1
+  },
+  {
+   "fieldname": "booking_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Booking Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Time",
+   "label": "Start Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Time",
+   "label": "End Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Booked\nCompleted\nCancelled",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-19 17:33:50.594615",
+ "modified_by": "Administrator",
+ "module": "Ev Charging",
+ "name": "Booking",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
